@@ -265,7 +265,7 @@ sky(pgs[7],'nc',4,60,35);
 /* 1 envelope */
 const env=$('.env');
 const t=new Date(2026,10,28),dd=Math.ceil((t-new Date())/864e5);
-$('#cd').textContent=dd>1?`${dd} sleeps until our day 🌙`:dd===1?'Our day is tomorrow 🌙':'Today is our day 🌷';
+$('#cd').textContent=dd>1?`${dd} sleeps until our day 🌙`:dd===1?'Our day is today 🧿 🌙':'Today is our day 🌷';
 env.onclick=()=>{if(env.classList.contains('open'))return;env.classList.add('open');burst(...mid(env));setTimeout(()=>burst(...mid(env),['💌','💗','✨'],10),500);setTimeout(()=>go(1),2000)};
 enter[0]=()=>env.classList.remove('open');
 
